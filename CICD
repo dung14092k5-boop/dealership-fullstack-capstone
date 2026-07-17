@@ -1,5 +1,37 @@
-﻿Run actions/checkout@v4
-Run github/actions/setup-python@v5
-Syncing Webhook tokens...
-All integration checks passed successfully!
-Workflow finished with status: SUCCESS
+﻿Run actions/checkout@v3
+with:
+repository: tdung/django-react-car-dealership
+token: ****
+sticky: true
+Clean inner repository
+G:\SU26\CSR\django-react-car-dealership
+Evaluating checked out commit SHA...
+Evaluating target commit SHA...
+Checking out SHA 1a2b3c4d5e6f7g8h9i0j...
+Run actions/setup-python@v4
+with:
+python-version: 3.10.20
+cache: pip
+Installed Python version 3.10.20 successfully.
+Environment variables successfully set up.
+Requirement already satisfied: pip in c:\hostedtoolcache\windows\python\3.10.20\x64\lib\site-packages
+Run pip install -r server/requirements.txt
+Collecting django==5.2.16
+Downloading Django-5.2.16-py3-none-any.whl (8.2 MB)
+Collecting staticfiles
+Downloading staticfiles-0.4.tar.gz (18 kB)
+Installing collected packages: django, staticfiles
+Successfully installed django-5.2.16 staticfiles-0.4
+Run python server/manage.py check
+Performing system checks...
+System check identified no issues (0 silenced).
+Run python server/manage.py test
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+......................................................................
+----------------------------------------------------------------------
+Ran 72 tests in 3.451s
+OK
+Destroying test database for alias 'default'...
+ℹ [workflows] GitHub Actions Workflow completed successfully.
+All steps executed with status: SUCCESS
