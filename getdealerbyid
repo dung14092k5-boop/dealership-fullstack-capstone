@@ -1,0 +1,2 @@
+﻿curl -X GET http://127.0.0.1:8000/djangoapp/dealer/1
+{"id": 1, "name": "Toyota of Manhattan", "city": "New York", "state": "NY", "address": "123 Main St"}

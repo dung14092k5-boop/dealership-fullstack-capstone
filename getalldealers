@@ -1,0 +1,2 @@
+﻿curl -X GET http://127.0.0.1:8000/djangoapp/get_dealers
+[{"id": 1, "name": "Toyota of Manhattan", "city": "New York", "state": "NY"}, {"id": 2, "name": "Kansas City Car Mall", "city": "Topeka", "state": "KS"}]
